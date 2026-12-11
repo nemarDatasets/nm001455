@@ -1,0 +1,39 @@
+{
+  "Name": "Inter-brain coupling during language learning contributes to learning outcomes",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Markus, Andrey"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/wwxvt668hs.1",
+    "https://data.mendeley.com/datasets/wwxvt668hs/1",
+    "https://doi.org/10.1093/scan/nsaf045"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "a592a70c51",
+      "CodeURL": "https://github.com/nemarDatasets/nm000865/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/wwxvt668hs/1",
+      "DOI": "10.17632/wwxvt668hs.1",
+      "Version": "Mendeley Data version 1 (2024-04-02T15:43:27Z)"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1093/scan/nsaf045).",
+  "EthicsApprovals": [
+    "Informed consent was obtained from each participant in accordance with the protocol approved by the University of Haifa’s Institutional Review Board."
+  ],
+  "Funding": [
+    "Research and Innovation Programme, 101020091 DLV-101020091",
+    "European Research Council",
+    "European Union"
+  ],
+  "Version": "1.0.0"
+}
