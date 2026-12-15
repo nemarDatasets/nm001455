@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Inter-brain coupling during language learning contributes to learning outcomes",
-  "description": "This dataset contains fNIRS hyperscanning recordings from female learners and teachers during a language learning task. It was collected to examine how inter-brain coupling relates to learning outcomes. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release deposited by Andrey Markus. The associated paper is by Shamay-Tsoory, Markovich, Markus and Bitan. The release includes 27 participants (the paper describes 60 learners, so this is a subset) and 108 raw continuous-wave recordings acquired with an Artinis Brite24 system at 50 Hz. Limitations: the task label is 'unknown' and no optode positions are available.",
-  "methods_description": "Recordings were acquired with an Artinis Brite24 fNIRS system (Oxysoft) at 50 Hz with a 3 cm source-detector separation. Raw light-intensity tables exported from the .oxy files were converted to SNIRF as continuous-wave amplitude channels without filtering or resampling. Event markers were converted to stimulus groups.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from 27 participants collected during a language learning study. These 27 participants are a subset of the 60 learners described in the associated paper (Shamay-Tsoory, Markovich, Markus, and Bitan; doi:10.1093/scan/nsaf045). It examines how inter-brain coupling between learners and teachers relates to learning outcomes. Raw continuous-wave light intensity recordings from an Artinis Brite24 system (50 Hz) were converted to BIDS-NIRS (SNIRF format) from a public Mendeley Data release (doi:10.17632/wwxvt668hs.1) deposited by Andrey Markus, the only creator listed in the source repository metadata. The original study and paper are credited to S. Shamay-Tsoory, A. Markovich, A. Markus, and T. Bitan; please cite the paper alongside this dataset.",
+  "methods_description": "fNIRS data were acquired with an Artinis Brite24 system at 50 Hz, with a 3 cm source-detector separation and two nominal wavelengths (about 757 and 844 nm). Raw Oxysoft .oxy5 files were converted to SNIRF 1.1 as CW amplitude channels without filtering or resampling, and event markers became stim groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,23 +14,25 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "hyperscanning"
     },
     {
       "term": "inter-brain coupling"
     },
     {
-      "term": "language learning"
+      "term": "wavelet coherence"
     },
     {
-      "term": "language acquisition"
+      "term": "language learning"
     },
     {
       "term": "social interaction"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -83,5 +85,5 @@
     ".snirf",
     ".tsv"
   ],
-  "source_hash": "b03b4b26e66954e10c53919b30efdd21ddd8447a689ebd7532004c5534f001b7"
+  "source_hash": "95f67c653dad961564a827a6bdebb2faa2aaa3eeb1c33e6c81bd656f4f75c9e4"
 }
