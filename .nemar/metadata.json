@@ -1,9 +1,38 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Inter-brain coupling during language learning contributes to learning outcomes",
+  "description": "This dataset contains fNIRS hyperscanning recordings from female learners and teachers during a language learning task. It was collected to examine how inter-brain coupling relates to learning outcomes. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release deposited by Andrey Markus. The associated paper is by Shamay-Tsoory, Markovich, Markus and Bitan. The release includes 27 participants (the paper describes 60 learners, so this is a subset) and 108 raw continuous-wave recordings acquired with an Artinis Brite24 system at 50 Hz. Limitations: the task label is 'unknown' and no optode positions are available.",
+  "methods_description": "Recordings were acquired with an Artinis Brite24 fNIRS system (Oxysoft) at 50 Hz with a 3 cm source-detector separation. Raw light-intensity tables exported from the .oxy files were converted to SNIRF as continuous-wave amplitude channels without filtering or resampling. Event markers were converted to stimulus groups.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Markus, Andrey": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "inter-brain coupling"
+    },
+    {
+      "term": "language learning"
+    },
+    {
+      "term": "language acquisition"
+    },
+    {
+      "term": "social interaction"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/wwxvt668hs.1",
@@ -39,45 +68,20 @@
       "award_title": "Research and Innovation Programme, DLV-101020091"
     }
   ],
-  "title": "Inter-brain coupling during language learning contributes to learning outcomes",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "4.39 GB (109 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "This dataset contains fNIRS hyperscanning recordings from female participants learning a language, collected to examine how inter-brain coupling between learners and teachers relates to learning outcomes. The release is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data deposit. It includes 27 participants and 108 recordings of raw continuous-wave light intensity, acquired with an Artinis Brite24 system at 50 Hz.",
-  "methods_description": "Data were recorded with an Artinis Medical Systems Brite24 fNIRS system at a 50 Hz sampling rate. The source-detector separation was 3 cm, and raw light intensity was exported from Oxysoft files. The recordings were converted to SNIRF 1.1 as continuous-wave amplitude channels without filtering or resampling, with event markers converted to stim groups.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "inter-brain coupling"
-    },
-    {
-      "term": "language learning"
-    },
-    {
-      "term": "social interaction"
-    },
-    {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
-    }
   ],
   "source_hash": "b03b4b26e66954e10c53919b30efdd21ddd8447a689ebd7532004c5534f001b7"
 }
