@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Inter-brain coupling during language learning contributes to learning outcomes",
-  "description": "This dataset contains fNIRS hyperscanning recordings from female learners and teachers during a language learning task, collected to study how inter-brain coupling relates to learning outcomes. It comprises 108 recordings from 27 participants acquired with an Artinis Brite24 system at 50 Hz. This release is a subset of the sample described in the associated paper (60 learners plus 3 teachers). The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release (Markus, 2024); the associated paper is Shamay-Tsoory, Markovich, Markus and Bitan (2025).",
-  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Medical Systems Brite24 system at 50 Hz using Oxysoft, with a source-detector separation of 3 cm. Raw light-intensity data were exported from Oxy files and converted to SNIRF 1.1 with CW amplitude channels, without filtering or resampling.",
+  "description": "This dataset contains fNIRS hyperscanning recordings acquired during a language learning task, collected to examine whether inter-brain coupling between learners and teachers relates to learning outcomes. The associated paper (Shamay-Tsoory, Markovich, Markus and Bitan, Social Cognitive and Affective Neuroscience, 2025) describes the study. This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release deposited by Andrey Markus, comprising 108 raw continuous-wave recordings from 27 participants, recorded with an Artinis Brite24 system at 50 Hz.",
+  "methods_description": "fNIRS data were recorded with an Artinis Brite24 system (Oxysoft) at 50 Hz with a source-detector separation of 3 cm. Raw light-intensity tables exported from Artinis .oxy files were converted to SNIRF 1.1 as CW amplitude channels without filtering or resampling. Event markers were converted to stimulus groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,6 +12,9 @@
   "keywords": [
     {
       "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "hyperscanning"
@@ -26,16 +29,14 @@
       "term": "social interaction"
     },
     {
-      "term": "SNIRF"
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
     },
     {
-      "term": "wavelet transform coherence"
-    },
-    {
-      "term": "teacher-learner interaction"
-    },
-    {
-      "term": "Artinis Brite24"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013999"
     }
   ],
   "related_identifiers": [
@@ -70,7 +71,7 @@
     {
       "funder_name": "European Research Council",
       "award_number": "101020091",
-      "award_title": "Research and Innovation Programme, DLV-101020091"
+      "award_title": "DLV-101020091"
     }
   ],
   "resource_type_general": "Dataset",
@@ -86,7 +87,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "2f2898f56b9040f8a83bc5ef16804e4930824324211eb599c2ee62b75b8996e1"
+  "source_hash": "b87ee14dfffffa7cefc7223995331a33bc53f5d8691ea7a05e1b467f616adf13"
 }
