@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Inter-brain coupling during language learning contributes to learning outcomes",
-  "description": "This dataset contains fNIRS hyperscanning recordings acquired during a language learning task, collected to examine whether inter-brain coupling between learners and teachers relates to learning outcomes. The associated paper (Shamay-Tsoory, Markovich, Markus and Bitan, Social Cognitive and Affective Neuroscience, 2025) describes the study. This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release deposited by Andrey Markus, comprising 108 raw continuous-wave recordings from 27 participants, recorded with an Artinis Brite24 system at 50 Hz.",
-  "methods_description": "fNIRS data were recorded with an Artinis Brite24 system (Oxysoft) at 50 Hz with a source-detector separation of 3 cm. Raw light-intensity tables exported from Artinis .oxy files were converted to SNIRF 1.1 as CW amplitude channels without filtering or resampling. Event markers were converted to stimulus groups.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from a language learning study in which learners interacted with teachers, used to examine whether inter-brain coupling relates to learning outcomes. It comprises 108 continuous-wave recordings from 27 participants, acquired with an Artinis Brite24 system at 50 Hz and converted to BIDS-NIRS (SNIRF). The release is a subset (27 participants) of the 60 learners described in the associated paper; task labels are not specified in the source release. The data are a BIDS conversion of a public Mendeley Data release (deposited by Andrey Markus) supporting the associated paper by S. Shamay-Tsoory, A. Markovich, A. Markus, and T. Bitan.",
+  "methods_description": "Data were recorded with an Artinis Brite24 fNIRS system at 50 Hz (nominal wavelengths about 757 and 844 nm). Original .oxy5 files were converted to SNIRF continuous-wave intensity data (linear ADC counts) with header event marks stored as stim groups. No filtering, resampling, or hemoglobin conversion was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,9 +12,6 @@
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     },
     {
       "term": "hyperscanning"
@@ -29,14 +26,9 @@
       "term": "social interaction"
     },
     {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013999"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -71,7 +63,7 @@
     {
       "funder_name": "European Research Council",
       "award_number": "101020091",
-      "award_title": "DLV-101020091"
+      "award_title": "Research and Innovation Programme, DLV-101020091"
     }
   ],
   "resource_type_general": "Dataset",
@@ -90,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b87ee14dfffffa7cefc7223995331a33bc53f5d8691ea7a05e1b467f616adf13"
+  "source_hash": "74b9201cd0df7acdf2fd6ec080c882fd007f49839e1baaf312d4488d982d099d"
 }
