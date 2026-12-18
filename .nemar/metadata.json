@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Inter-brain coupling during language learning contributes to learning outcomes",
-  "description": "This dataset contains fNIRS hyperscanning recordings from a language learning study in which learners interacted with teachers, used to examine whether inter-brain coupling relates to learning outcomes. It comprises 108 continuous-wave recordings from 27 participants, acquired with an Artinis Brite24 system at 50 Hz and converted to BIDS-NIRS (SNIRF). The release is a subset (27 participants) of the 60 learners described in the associated paper; task labels are not specified in the source release. The data are a BIDS conversion of a public Mendeley Data release (deposited by Andrey Markus) supporting the associated paper by S. Shamay-Tsoory, A. Markovich, A. Markus, and T. Bitan.",
-  "methods_description": "Data were recorded with an Artinis Brite24 fNIRS system at 50 Hz (nominal wavelengths about 757 and 844 nm). Original .oxy5 files were converted to SNIRF continuous-wave intensity data (linear ADC counts) with header event marks stored as stim groups. No filtering, resampling, or hemoglobin conversion was applied.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from a study of inter-brain coupling during language learning, measured with an Artinis Brite24 system. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release (deposited by A. Markus), covering 27 participants and 108 recordings sampled at 50 Hz. The associated paper (Shamay-Tsoory, Markovich, Markus and Bitan) links inter-brain coupling to learning outcomes; it reports 60 learners in total, of whom this release contains 27.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite24 system at 50 Hz, with nominal wavelengths of about 757 and 844 nm. Source .oxy5 files were converted to SNIRF 1.1 raw light-intensity channels (linear detector ADC counts). No filtering, resampling or hemoglobin conversion was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -63,7 +63,7 @@
     {
       "funder_name": "European Research Council",
       "award_number": "101020091",
-      "award_title": "Research and Innovation Programme, DLV-101020091"
+      "award_title": "DLV-101020091"
     }
   ],
   "resource_type_general": "Dataset",
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "74b9201cd0df7acdf2fd6ec080c882fd007f49839e1baaf312d4488d982d099d"
+  "source_hash": "fb44bcd6954b0e4a177782d2ad1a66097471744681b83c1c74d62fc36c263370"
 }
